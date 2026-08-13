@@ -1,0 +1,12 @@
+time,level,message
+18:39:45,INFO,Interview session started
+18:40:16,BAD,EVENT: OBJECT | Dur: 8.6s | Conf: 79% | +17.8 pts
+18:40:27,BAD,EVENT: TAB_SWITCH | Switched to: OBJECT_20260813_184016_676.jpg - FraudDetectionSystem - Visual Studio Code | +8.0 pts
+18:40:30,BAD,EVENT: TAB_SWITCH | Switched to: Device_laptop_20260813_170421_565.jpg - FraudDetectionSystem - Visual Studio Code | +12.0 pts
+18:40:32,BAD,EVENT: TAB_SWITCH | Switched to: Device_laptop_20260813_170453_978.jpg - FraudDetectionSystem - Visual Studio Code | +14.4 pts
+18:40:33,BAD,EVENT: TAB_SWITCH | Switched to: OBJECT_20260813_184016_676.jpg - FraudDetectionSystem - Visual Studio Code | +17.6 pts
+18:40:38,BAD,EVENT: TAB_SWITCH | Switched to: Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.2 - Google Chrome | +17.6 pts
+18:40:40,BAD,EVENT: TAB_SWITCH | Switched to: OBJECT_20260813_184016_676.jpg - FraudDetectionSystem - Visual Studio Code | +22.4 pts
+18:40:41,BAD,EVENT: TAB_SWITCH | Switched to: Interview Monitor  |  Q=Quit  M=Mute | +22.4 pts
+18:40:42,BAD,EVENT: TAB_SWITCH | Switched to: OBJECT_20260813_184016_676.jpg - FraudDetectionSystem - Visual Studio Code | +22.4 pts
+18:42:05,INFO,Interview session stopped
